@@ -1,0 +1,10 @@
+{
+  "users": [
+    { "id": 1, "name": "Asha", "city": "Pune" },
+    { "id": 2, "name": "Kabir", "city": "Delhi" }
+  ],
+  "posts": [
+    { "id": 1, "userId": 1, "title": "I learnt Rust lifetimes!" }
+  ],
+  "profile": { "name": "Vanshika", "learning": "Rust" }
+}
